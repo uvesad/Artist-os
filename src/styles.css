@@ -133,3 +133,8 @@ summary { color: var(--text); cursor: pointer; }
   .content-board { grid-template-columns: 1fr; overflow: visible; }
   .bar-row { grid-template-columns: 1fr; }
 }
+
+.secondary-button { border: 1px solid var(--line); background: rgba(255,255,255,.07); color: var(--text); border-radius: 12px; padding: 8px 12px; text-align: center; }
+.secondary-button:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#backup-status:empty { display: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

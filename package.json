@@ -1,11 +1,22 @@
 {
   "name": "artist-os",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.js",
     "build": "node scripts/build.js",
-    "preview": "node scripts/preview.js"
+    "preview": "node scripts/preview.js",
+    "test": "node --test",
+    "check": "node --check src/main.js && node --check src/data.js && npm test && npm run build"
+  },
+  "description": "Local-first release, budget and content planning for independent musicians.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uvesad/Artist-os.git"
   }
 }

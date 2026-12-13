@@ -1,5 +1,9 @@
 # Artist OS
 
+[English overview](docs/overview.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+
+**Software local-first de código abierto para organizar lanzamientos musicales, presupuestos y contenido sin depender de un servicio de pago.**
+
 Artist OS es una app SaaS local para artistas independientes, managers y equipos creativos musicales. Permite organizar releases, gastos musicales y contenido para redes sociales desde una interfaz oscura, moderna y responsive.
 
 ## Qué incluye
@@ -14,6 +18,10 @@ Artist OS es una app SaaS local para artistas independientes, managers y equipos
 ## Persistencia de datos
 
 La app no usa login, base de datos externa ni APIs reales. Toda la información se guarda en `localStorage`, dentro del navegador del usuario. Si cambias de navegador o limpias los datos del sitio, la información local puede desaparecer.
+
+## Copias de seguridad y portabilidad
+
+Utiliza **Exportar copia JSON** en la barra lateral para guardar tus datos en un archivo. **Importar copia JSON** valida el formato y solicita confirmación antes de reemplazar los datos. El archivo puede contener información personal o financiera: no lo publiques ni lo compartas sin revisarlo. Eliminar un lanzamiento desvincula sus gastos y contenidos, sin borrarlos.
 
 ## Requisitos
 
@@ -56,7 +64,6 @@ El proyecto está preparado para Vercel con `vercel.json`:
 
 - Build command: `npm run build`.
 - Output directory: `dist`.
-- Rewrite a `index.html` para soportar la app como SPA.
 
 Pasos recomendados:
 
@@ -79,3 +86,16 @@ vercel.json       # Configuración de despliegue para Vercel
 ## Nota para futuras mejoras
 
 El código se mantiene en una app JavaScript sencilla para que sea fácil de leer y modificar. Cuando el producto crezca, se pueden separar componentes por carpetas y añadir autenticación, base de datos o integraciones reales con plataformas sociales.
+
+## Pruebas y contribuciones
+
+```bash
+npm ci
+npm run check
+```
+
+La comprobación ejecuta validación de sintaxis, pruebas y compilación estática. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para proponer cambios. El proyecto está en fase temprana; no se presupone adopción externa.
+
+## Licencia
+
+MIT: consulta [LICENSE](LICENSE).
